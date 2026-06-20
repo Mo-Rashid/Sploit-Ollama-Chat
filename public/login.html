@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Ollama Chat</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <div class="login-wrapper">
+    <div class="login-card">
+      <div class="logo">OC</div>
+      <h1>Welcome Back</h1>
+      <p>Login with email and password</p>
+
+      <form id="loginForm" class="login-form">
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password" required />
+
+        <button type="submit">Login</button>
+      </form>
+
+      <div class="note">
+        First time email/password will create account automatically
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

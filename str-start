@@ -1,0 +1,8 @@
+cd ~/Documents/Gemma4/ollama-chat-app  
+
+sudo systemctl start mongod
+
+
+systemctl status ollama
+
+nodemon server.js
